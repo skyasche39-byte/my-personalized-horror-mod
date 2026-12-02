@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "the_learning_haunt_zm5nckrd.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "the_learning_haunt_zm5nckrd.refmap.json",
+  "mixins": [],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+    "jumpscare_sting": {
+        "sounds": [
+            {
+                "name": "the-learning-haunt-zm5nckrd:jumpscare_sting"
+            }
+        ]
+    },
+    "output": {
+        "sounds": [
+            {
+                "name": "the-learning-haunt-zm5nckrd:output"
+            }
+        ]
+    }
+}
